@@ -1,0 +1,10 @@
+build/
+out/
+.vs/
+
+*.log
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb

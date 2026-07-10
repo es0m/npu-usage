@@ -1,0 +1,6 @@
+fr00: create a minimal cmake based c++ application called "npu-usage", which runs with no external dependencies. 
+fr01: implement a performance counter application for NPU (put in src/npuusage); add options to show usage repeatedly at a given time difference (e.g. "--sample 100" for 100ms samples. Add an option to write out to stdout and a log file (and both in parallel). add options to run repeatedly until canceled using e.g. ctrl-c, add options to run N times ("--repeat N") or for a fixed time ("--runfor X" for X seconds). Add clean exits on sending ctrl-c to the program. 
+use instructions in
+https://learn.microsoft.com/en-us/answers/questions/1700210/how-to-read-and-output-the-npu-utilization
+and https://learn.microsoft.com/en-us/answers/questions/1692325/how-to-programatically-get-npu-utilization-using-c to implement. Keep the code as small and clean as possible. 
+
