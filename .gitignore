@@ -1,10 +1,64 @@
+# Build directories
 build/
 out/
-.vs/
+cmake-build-*/
 
-*.log
-*.exe
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+compile_commands.json
+
+# Native build output
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+bin/
+lib/
+obj/
+
+# Compiled objects and binaries
+*.o
 *.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Debug symbols and compiler/linker byproducts
 *.pdb
 *.ilk
 *.idb
+*.exp
+*.map
+*.dSYM/
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.user
+
+# Visual Studio Code / clangd
+.vscode/
+.cache/
+.clangd/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
